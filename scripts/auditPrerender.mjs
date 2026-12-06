@@ -105,7 +105,8 @@ for (const p of allPaths) {
   if (isPlaceholderOnly) contentIssues++;
 
   // 3. exactly one h1
-  const h1Count = (h.match(/<h1[\s>]/g) || []).length;
+  const rootHtmlForH1 = (h.match(/<div id="root">([\s\S]*?)<\/div>/) || [])[1] || "";
+  const h1Count = (rootHtmlForH1.match(/<h1[\s>]/g) || []).length;
   if (h1Count !== 1) { h1Issues++; if (badH1Samples.length < 5) badH1Samples.push(`${p}: ${h1Count} H1`); }
 
   // 4. own title
