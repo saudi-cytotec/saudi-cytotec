@@ -1,6 +1,119 @@
+# Saudiersaa — crawler access policy
+# Public, indexable website content is available to search engines and AI answer/search crawlers.
+# Private/admin/API endpoints remain excluded.
+
 User-agent: *
 Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
 
+# OpenAI search and user-requested retrieval
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+# OpenAI model crawler (separate from ChatGPT Search)
+User-agent: GPTBot
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+# Anthropic / Claude search and retrieval
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+User-agent: Claude-User
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+# Perplexity search
+User-agent: PerplexityBot
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+# Google Search / Gemini discovery
+User-agent: Googlebot
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+# Microsoft Bing / Copilot discovery
+User-agent: Bingbot
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+# Apple discovery
+User-agent: Applebot
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+# Other major AI/search crawlers
+User-agent: Amazonbot
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+User-agent: Bytespider
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+User-agent: cohere-ai
+Allow: /
 Disallow: /search
 Disallow: /admin
 Disallow: /api
