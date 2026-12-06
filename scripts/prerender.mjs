@@ -28,12 +28,18 @@ if (!fs.existsSync(DIST_HTML)) {
 const html = fs.readFileSync(DIST_HTML, "utf8");
 
 let bundlePath;
-const assetsDir = path.join(ROOT, "dist", "assets");
-if (fs.existsSync(assetsDir)) {
-  const assetJs = fs.readdirSync(assetsDir).find((f) => f.endsWith(".js") && (f.startsWith("index-") || f.startsWith("index.")));
-  if (assetJs) bundlePath = path.join(assetsDir, assetJs);
+const assetsDir = path.join(DIST_DIR, "assets");
+// Use the exact Vite entry referenced by dist/index.html. Selecting the first
+// filename beginning with "index-" can accidentally load a non-entry chunk.
+const entrySrc = html.match(/<script\b[^>]*type=["']module["'][^>]*src=["']([^"']+)["'][^>]*><\/script>/i)?.[1]
+  || html.match(/<script\b[^>]*src=["']([^"']+)["'][^>]*type=["']module["'][^>]*><\/script>/i)?.[1];
+if (entrySrc) {
+  const entryPath = new URL(entrySrc, "https://saudiersaa.com/").pathname;
+  bundlePath = path.resolve(DIST_DIR, `. ${entryPath}`.replace(/^\. /, ""));
+  if (!bundlePath.startsWith(DIST_DIR + path.sep) || !fs.existsSync(bundlePath)) {
+    throw new Error(`[prerender] Vite entry script not found inside dist: ${entrySrc}`);
+  }
 }
-
 if (!bundlePath) {
   const chunks = [...html.matchAll(/<script type="module"[^>]*>([\s\S]*?)<\/script>/g)]
     .map((m) => m[1])
