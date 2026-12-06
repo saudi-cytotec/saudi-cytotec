@@ -22,6 +22,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { JSDOM } from "jsdom";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -80,6 +81,8 @@ let contentIssues = 0;
 let waIssues = 0;
 const badTitleSamples = [];
 const badCanonicalSamples = [];
+const badH1Samples = [];
+const badMarkerSamples = [];
 
 for (const p of allPaths) {
   const file = fileFor(p);
@@ -103,8 +106,10 @@ for (const p of allPaths) {
   if (isPlaceholderOnly) contentIssues++;
 
   // 3. exactly one h1
-  const h1Count = (h.match(/<h1[\s>]/g) || []).length;
-  if (h1Count !== 1) h1Issues++;
+  const parsedPage = new JSDOM(h);
+  const h1Count = parsedPage.window.document.querySelectorAll("#root h1").length;
+  parsedPage.window.close();
+  if (h1Count !== 1) { h1Issues++; if (badH1Samples.length < 5) badH1Samples.push(`${p}: ${h1Count} H1`); }
 
   // 4. own title
   const title = (headMeta.match(/<title>([^<]*)<\/title>/) || [])[1] || "";
@@ -137,7 +142,7 @@ for (const p of allPaths) {
   if (inSitemap && !robots.startsWith("index,follow")) robotsIssues++;
 
   // 9. markers
-  if (!headMeta.includes('name="prerender"') || !head.includes(`name="prerender-path" content="${p}"`)) markerIssues++;
+  if (!headMeta.includes('name="prerender"') || !head.includes(`name="prerender-path" content="${p}"`)) { markerIssues++; if (badMarkerSamples.length < 5) badMarkerSamples.push(p); }
 
   // 10. wa.me links — only the approved number
   const waDigits = [...h.matchAll(/wa\.me\/(\d+)/g)].map((m) => m[1]);
@@ -146,13 +151,13 @@ for (const p of allPaths) {
 
 report("per-route static files exist", missing === 0, missing === 0 ? `all ${allPaths.length} pages have a dist file` : `${missing} missing`);
 report("real rendered content in #root", contentIssues === 0, contentIssues === 0 ? "no page is placeholder-only" : `${contentIssues} pages look placeholder-only`);
-report("exactly one H1 per page", h1Issues === 0, h1Issues === 0 ? `${allPaths.length}/${allPaths.length} pages` : `${h1Issues} pages with !=1 h1`);
+report("exactly one H1 per page", h1Issues === 0, h1Issues === 0 ? `${allPaths.length}/${allPaths.length} pages` : `${h1Issues} pages with !=1 h1: ${badH1Samples.join("; ")}`);
 report("page-specific titles", titleIssues === 0, titleIssues === 0 ? "no page reuses the home title" : `${titleIssues} issues: ${badTitleSamples.join("; ")}`);
 report("self-referencing canonicals", canonicalIssues === 0, canonicalIssues === 0 ? "every canonical is the page's own URL" : `${canonicalIssues} issues: ${badCanonicalSamples.join("; ")}`);
 report("meta description present", descIssues === 0, descIssues === 0 ? "all pages" : `${descIssues} missing`);
 report("Open Graph title/url consistent", ogIssues === 0, ogIssues === 0 ? "all pages" : `${ogIssues} issues`);
 report("robots index,follow for sitemap URLs", robotsIssues === 0, robotsIssues === 0 ? "all sitemap URLs" : `${robotsIssues} wrong`);
-report("prerender + path markers", markerIssues === 0, markerIssues === 0 ? "all pages" : `${markerIssues} missing markers`);
+report("prerender + path markers", markerIssues === 0, markerIssues === 0 ? "all pages" : `${markerIssues} missing markers: ${badMarkerSamples.join("; ")}`);
 report("only the approved wa.me number", waIssues === 0, waIssues === 0 ? "wa.me/966530945626 everywhere" : `${waIssues} pages with a different wa.me number`);
 
 console.log(`\nPRERENDER AUDIT: ${criticals === 0 ? "PASS" : "FAIL"} (${results.length - criticals}/${results.length} checks)`);
