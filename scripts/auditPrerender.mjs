@@ -22,6 +22,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { JSDOM } from "jsdom";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -105,8 +106,9 @@ for (const p of allPaths) {
   if (isPlaceholderOnly) contentIssues++;
 
   // 3. exactly one h1
-  const rootHtmlForH1 = (h.match(/<div id="root">([\s\S]*?)<\/div>/) || [])[1] || "";
-  const h1Count = (rootHtmlForH1.match(/<h1[\s>]/g) || []).length;
+  const parsedPage = new JSDOM(h);
+  const h1Count = parsedPage.window.document.querySelectorAll("#root h1").length;
+  parsedPage.window.close();
   if (h1Count !== 1) { h1Issues++; if (badH1Samples.length < 5) badH1Samples.push(`${p}: ${h1Count} H1`); }
 
   // 4. own title
