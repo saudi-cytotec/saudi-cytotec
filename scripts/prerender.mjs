@@ -35,7 +35,7 @@ const entrySrc = html.match(/<script\b[^>]*type=["']module["'][^>]*src=["']([^"'
   || html.match(/<script\b[^>]*src=["']([^"']+)["'][^>]*type=["']module["'][^>]*><\/script>/i)?.[1];
 if (entrySrc) {
   const entryPath = new URL(entrySrc, "https://saudiersaa.com/").pathname;
-  bundlePath = path.resolve(DIST_DIR, `. ${entryPath}`.replace(/^\. /, ""));
+  bundlePath = path.resolve(DIST_DIR, entryPath.replace(/^\/+/, ""));
   if (!bundlePath.startsWith(DIST_DIR + path.sep) || !fs.existsSync(bundlePath)) {
     throw new Error(`[prerender] Vite entry script not found inside dist: ${entrySrc}`);
   }
