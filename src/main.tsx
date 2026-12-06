@@ -3,6 +3,7 @@ import { createRoot, hydrateRoot } from "react-dom/client";
 import { HelmetProvider } from "react-helmet-async";
 import { BrowserRouter } from "react-router-dom";
 import App from "./App";
+import "./index.css";
 import { CatalogProvider } from "./cms/CatalogContext";
 
 const root = document.getElementById("root")!;
