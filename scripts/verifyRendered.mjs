@@ -50,10 +50,15 @@ if (!fs.existsSync(DIST_HTML)) {
 const html = fs.readFileSync(DIST_HTML, "utf8");
 let bundlePath;
 const assetsDir = path.join(ROOT, "dist", "assets");
-if (fs.existsSync(assetsDir)) {
-  const assetJs = fs.readdirSync(assetsDir).find((f) => f.endsWith(".js") && (f.startsWith("index-") || f.startsWith("index.")));
-  if (assetJs) {
-    bundlePath = path.join(assetsDir, assetJs);
+// Resolve the real Vite entry from the built HTML rather than guessing from
+// the first matching filename in dist/assets.
+const entrySrc = html.match(/<script\b[^>]*type=["']module["'][^>]*src=["']([^"']+)["'][^>]*><\/script>/i)?.[1]
+  || html.match(/<script\b[^>]*src=["']([^"']+)["'][^>]*type=["']module["'][^>]*><\/script>/i)?.[1];
+if (entrySrc) {
+  const entryPath = new URL(entrySrc, "https://saudiersaa.com/").pathname;
+  bundlePath = path.resolve(ROOT, "dist", entryPath.replace(/^\//, ""));
+  if (!bundlePath.startsWith(path.resolve(ROOT, "dist") + path.sep) || !fs.existsSync(bundlePath)) {
+    throw new Error(`[verify] Vite entry script not found inside dist: ${entrySrc}`);
   }
 }
 if (!bundlePath) {
