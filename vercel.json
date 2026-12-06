@@ -400,16 +400,6 @@
       "statusCode": 301
     },
     {
-      "source": "/feed",
-      "destination": "/404",
-      "statusCode": 404
-    },
-    {
-      "source": "/feed/",
-      "destination": "/404",
-      "statusCode": 404
-    },
-    {
       "source": "/blog/cytotec-jazan/",
       "destination": "/service-areas",
       "statusCode": 301
