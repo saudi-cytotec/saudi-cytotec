@@ -1640,7 +1640,7 @@ export const articleIndex: ArticleSummary[] = [
       "saudi-drug-regulation-context"
     ],
     "noindex": false
-  }
+  },
   {
     "slug": "late-period-causes-and-pregnancy-test",
     "title": "تأخر الدورة الشهرية: الأسباب ومتى تجرين اختبار الحمل؟",
