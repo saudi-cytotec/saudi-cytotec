@@ -267,8 +267,8 @@ export const cluster11 = [
     "related": [
       "misoprostol-active-ingredient",
       "difference-cytotec-misoprostol",
-      "safety",
-      "medical-sources"
+      "unsafe-unsupervised-use",
+      "official-drug-leaflets"
     ],
     "points": [
       "ميفيبريستون دواء يعمل على مستقبلات البروجستيرون، بينما ميزوبروستول نظير للبروستاغلاندين E1.",
