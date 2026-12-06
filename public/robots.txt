@@ -21,6 +21,13 @@ Disallow: /search
 Disallow: /admin
 Disallow: /api
 
+# OpenAI model crawler (separate from ChatGPT Search)
+User-agent: GPTBot
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
 # Anthropic / Claude search and retrieval
 User-agent: Claude-SearchBot
 Allow: /
@@ -29,6 +36,12 @@ Disallow: /admin
 Disallow: /api
 
 User-agent: Claude-User
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+User-agent: ClaudeBot
 Allow: /
 Disallow: /search
 Disallow: /admin
@@ -69,6 +82,12 @@ Disallow: /api
 
 # Apple discovery
 User-agent: Applebot
+Allow: /
+Disallow: /search
+Disallow: /admin
+Disallow: /api
+
+User-agent: Applebot-Extended
 Allow: /
 Disallow: /search
 Disallow: /admin
