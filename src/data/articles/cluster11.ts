@@ -11,7 +11,8 @@ export const cluster11 = [
     "related": [
       "irregular-menstrual-cycle",
       "early-pregnancy-overview",
-      "warning-signs-in-pregnancy"
+      "warning-signs-in-pregnancy",
+      "pregnancy-without-penetration"
     ],
     "points": [
       "تأخر الدورة قد يرتبط بالحمل أو التوتر أو تغير الوزن أو اضطرابات الغدة الدرقية أو تكيس المبايض.",
@@ -43,7 +44,8 @@ export const cluster11 = [
     "related": [
       "early-pregnancy-overview",
       "late-period-causes-and-pregnancy-test",
-      "pregnancy-follow-up-care"
+      "pregnancy-follow-up-care",
+      "mifepristone-misoprostol-medical-difference"
     ],
     "points": [
       "ألم الثدي والانتفاخ والتقلصات والتعب قد تظهر قبل الدورة كما قد تظهر في بداية الحمل.",
@@ -107,7 +109,8 @@ export const cluster11 = [
     "related": [
       "womens-health-life-stages",
       "reproductive-health-reliable-info",
-      "reliable-womens-health-sources"
+      "reliable-womens-health-sources",
+      "vaginal-discharge-normal-or-not"
     ],
     "points": [
       "غشاء البكارة نسيج رقيق يحيط جزئياً بفتحة المهبل وتختلف أشكاله ومرونته بين الأشخاص.",
@@ -139,7 +142,9 @@ export const cluster11 = [
     "related": [
       "reproductive-tract-infections-awareness",
       "pelvic-pain-when-to-see-doctor",
-      "womens-health-life-stages"
+      "womens-health-life-stages",
+      "hymen-facts-and-myths",
+      "endometriosis-symptoms-diagnosis"
     ],
     "points": [
       "قد تكون الإفرازات الشفافة أو البيضاء الخفيفة جزءاً طبيعياً من وظيفة المهبل وتتغير كميتها وقوامها خلال الدورة.",
@@ -203,7 +208,8 @@ export const cluster11 = [
     "related": [
       "family-planning-education",
       "irregular-menstrual-cycle",
-      "reproductive-health-reliable-info"
+      "reproductive-health-reliable-info",
+      "birth-control-pills-types-side-effects"
     ],
     "points": [
       "اللولب وسيلة طويلة المفعول لمنع الحمل، ويُركب ويُزال بواسطة مقدم رعاية مدرب.",
