@@ -7,6 +7,38 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/2021/:path*",
+      "destination": "/api/legacy-gone"
+    },
+    {
+      "source": "/wp-content/:path*",
+      "destination": "/api/legacy-gone"
+    },
+    {
+      "source": "/wp-includes/:path*",
+      "destination": "/api/legacy-gone"
+    },
+    {
+      "source": "/wp-admin/:path*",
+      "destination": "/api/legacy-gone"
+    },
+    {
+      "source": "/wp-json/:path*",
+      "destination": "/api/legacy-gone"
+    },
+    {
+      "source": "/xmlrpc.php",
+      "destination": "/api/legacy-gone"
+    },
+    {
+      "source": "/feed",
+      "destination": "/api/legacy-gone"
+    },
+    {
+      "source": "/feed/:path*",
+      "destination": "/api/legacy-gone"
+    },
+    {
       "source": "/admin/:path*",
       "destination": "/index.html"
     },
