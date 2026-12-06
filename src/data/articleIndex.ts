@@ -1640,6 +1640,160 @@ export const articleIndex: ArticleSummary[] = [
       "saudi-drug-regulation-context"
     ],
     "noindex": false
+  },
+  {
+    "slug": "late-period-causes-and-pregnancy-test",
+    "title": "تأخر الدورة الشهرية: الأسباب ومتى تجرين اختبار الحمل؟",
+    "h1": "تأخر الدورة الشهرية: الأسباب المحتملة ومتى تحتاجين إلى فحص",
+    "metaTitle": "تأخر الدورة الشهرية: الأسباب واختبار الحمل | دليل صحة المرأة",
+    "metaDescription": "تعرفي على أسباب تأخر الدورة الشهرية، ومتى يكون اختبار الحمل مناسباً، والعلامات التي تستدعي تقييماً طبياً دون تهويل أو تشخيص ذاتي.",
+    "cluster": "womens-health",
+    "excerpt": "تأخر الدورة لا يعني الحمل بالضرورة؛ فهناك أسباب متعددة، ويعتمد التقييم على انتظام الدورة والأعراض واحتمال الحمل.",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "related": [
+      "irregular-menstrual-cycle",
+      "early-pregnancy-overview",
+      "warning-signs-in-pregnancy"
+    ],
+    "noindex": false
+  },
+  {
+    "slug": "early-pregnancy-symptoms-or-period",
+    "title": "أعراض الحمل المبكرة أم أعراض الدورة الشهرية؟",
+    "h1": "كيف تفرقين بين أعراض الحمل المبكرة وأعراض قرب الدورة؟",
+    "metaTitle": "أعراض الحمل المبكرة أم الدورة؟ الفرق وموعد الاختبار",
+    "metaDescription": "مقارنة توعوية بين أعراض الحمل المبكرة وأعراض ما قبل الدورة، مع توضيح لماذا لا تكفي الأعراض وحدها لتأكيد الحمل.",
+    "cluster": "womens-health",
+    "excerpt": "قد تتشابه علامات الحمل المبكر مع أعراض ما قبل الدورة؛ لذلك لا تكفي الأعراض وحدها للتأكد.",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "related": [
+      "early-pregnancy-overview",
+      "late-period-causes-and-pregnancy-test",
+      "pregnancy-follow-up-care"
+    ],
+    "noindex": false
+  },
+  {
+    "slug": "pregnancy-without-penetration",
+    "title": "هل يمكن حدوث حمل دون إيلاج؟ شرح طبي لاحتمالات الحمل",
+    "h1": "هل يحدث حمل دون إيلاج؟ ومتى يكون الاحتمال وارداً؟",
+    "metaTitle": "هل يحدث حمل بدون إيلاج؟ الاحتمالات والإجابة الطبية",
+    "metaDescription": "شرح طبي هادئ لاحتمال الحمل دون إيلاج، والفرق بين ملامسة الجلد ووجود السائل المنوي قرب فتحة المهبل، ومتى يفيد اختبار الحمل.",
+    "cluster": "womens-health",
+    "excerpt": "الحمل دون إيلاج ليس الاحتمال المعتاد، لكنه لا يُقيّم بكلمة نعم أو لا دون معرفة ما إذا وصل السائل المنوي إلى فتحة المهبل.",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "related": [
+      "late-period-causes-and-pregnancy-test",
+      "early-pregnancy-symptoms-or-period",
+      "early-pregnancy-overview"
+    ],
+    "noindex": false
+  },
+  {
+    "slug": "hymen-facts-and-myths",
+    "title": "غشاء البكارة: التكوين والاختلافات والحقائق الطبية",
+    "h1": "غشاء البكارة: ما الذي يمكن معرفته طبياً وما الذي لا يمكن؟",
+    "metaTitle": "غشاء البكارة: الأنواع والحقائق الطبية وتصحيح المفاهيم",
+    "metaDescription": "دليل توعوي عن غشاء البكارة واختلاف شكله الطبيعي، ولماذا لا يثبت الفحص وحده التاريخ الجنسي أو العذرية.",
+    "cluster": "womens-health",
+    "excerpt": "غشاء البكارة نسيج يختلف شكله ومرونته طبيعياً، ولا يصلح مظهره لإثبات التاريخ الجنسي أو ما يسمى بالعذرية.",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "related": [
+      "womens-health-life-stages",
+      "reproductive-health-reliable-info",
+      "reliable-womens-health-sources"
+    ],
+    "noindex": false
+  },
+  {
+    "slug": "vaginal-discharge-normal-or-not",
+    "title": "الإفرازات المهبلية: الطبيعي وغير الطبيعي ومتى تحتاجين للفحص",
+    "h1": "الإفرازات المهبلية: كيف تميزين التغير الطبيعي من علامات الالتهاب؟",
+    "metaTitle": "الإفرازات المهبلية: الألوان والأسباب ومتى تراجعين الطبيبة",
+    "metaDescription": "تعرفي على التغيرات الطبيعية في الإفرازات المهبلية والعلامات المصاحبة التي تستدعي الفحص، دون تشخيص اعتماداً على اللون وحده.",
+    "cluster": "womens-health",
+    "excerpt": "تتغير الإفرازات خلال الدورة، لكن الرائحة القوية أو الحكة أو الألم أو الحمى قد تشير إلى حاجة للفحص.",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "related": [
+      "reproductive-tract-infections-awareness",
+      "pelvic-pain-when-to-see-doctor",
+      "womens-health-life-stages"
+    ],
+    "noindex": false
+  },
+  {
+    "slug": "endometriosis-symptoms-diagnosis",
+    "title": "بطانة الرحم المهاجرة: الأعراض والتشخيص وخيارات الرعاية",
+    "h1": "بطانة الرحم المهاجرة: لماذا لا ينبغي تجاهل ألم الدورة والحوض؟",
+    "metaTitle": "بطانة الرحم المهاجرة: الأعراض والتشخيص والعلاج",
+    "metaDescription": "دليل توعوي عن بطانة الرحم المهاجرة وأعراضها المحتملة وتأثيرها على الحياة والخصوبة وطرق التقييم الطبي.",
+    "cluster": "womens-health",
+    "excerpt": "بطانة الرحم المهاجرة حالة مزمنة قد تسبب ألماً حوضياً ودورة مؤلمة وأعراضاً أخرى، ولا ينبغي تطبيع الألم المعطل للحياة.",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "related": [
+      "pelvic-pain-when-to-see-doctor",
+      "irregular-menstrual-cycle",
+      "womens-health-life-stages"
+    ],
+    "noindex": false
+  },
+  {
+    "slug": "iud-types-side-effects",
+    "title": "اللولب النحاسي والهرموني: الأنواع والآثار الجانبية",
+    "h1": "اللولب النحاسي أم الهرموني؟ الفروق وما ينبغي مناقشته قبل الاختيار",
+    "metaTitle": "أنواع اللولب النحاسي والهرموني: المميزات والآثار الجانبية",
+    "metaDescription": "مقارنة تثقيفية بين اللولب النحاسي والهرموني من حيث آلية العمل والتغيرات المحتملة في الدورة والآثار الجانبية ومراجعة الطبيبة.",
+    "cluster": "womens-health",
+    "excerpt": "يختلف اللولب النحاسي عن الهرموني في آلية العمل وتأثيره المحتمل على الدورة، والاختيار يعتمد على التاريخ الصحي والتفضيلات.",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "related": [
+      "family-planning-education",
+      "irregular-menstrual-cycle",
+      "reproductive-health-reliable-info"
+    ],
+    "noindex": false
+  },
+  {
+    "slug": "birth-control-pills-types-side-effects",
+    "title": "حبوب منع الحمل: الأنواع والآثار الجانبية وما يجب معرفته",
+    "h1": "حبوب منع الحمل: الأنواع والآثار الجانبية وكيف تختارين بمشورة طبية",
+    "metaTitle": "حبوب منع الحمل: الأنواع والأضرار والآثار الجانبية",
+    "metaDescription": "معلومات عامة عن أنواع حبوب منع الحمل والآثار الجانبية والموانع التي تستدعي مراجعة الطبيبة قبل اختيار الوسيلة.",
+    "cluster": "womens-health",
+    "excerpt": "حبوب منع الحمل ليست نوعاً واحداً؛ وتختلف الخيارات والموانع والآثار الجانبية حسب التركيبة والتاريخ الصحي.",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "related": [
+      "family-planning-education",
+      "iud-types-side-effects",
+      "reproductive-health-reliable-info"
+    ],
+    "noindex": false
+  },
+  {
+    "slug": "mifepristone-misoprostol-medical-difference",
+    "title": "ميفيبريستون وميزوبروستول: الفرق الدوائي والمعلومات الطبية",
+    "h1": "ما الفرق بين ميفيبريستون وميزوبروستول؟ شرح للمصطلحات والتحذيرات",
+    "metaTitle": "الفرق بين ميفيبريستون وميزوبروستول | معلومات طبية",
+    "metaDescription": "شرح تثقيفي للفرق بين ميفيبريستون وميزوبروستول من حيث الفئة الدوائية وآلية العمل العامة والتحذيرات، دون جرعات أو بروتوكولات استخدام.",
+    "cluster": "definition",
+    "excerpt": "ميفيبريستون وميزوبروستول مادتان مختلفتان دوائياً، وتختلف آلية عملهما والتحذيرات المرتبطة بهما.",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "related": [
+      "misoprostol-active-ingredient",
+      "difference-cytotec-misoprostol",
+      "safety",
+      "medical-sources"
+    ],
+    "noindex": false
   }
 ];
 
