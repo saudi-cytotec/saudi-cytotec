@@ -21,6 +21,9 @@ import type { CountryBlock, CountrySpec } from "../data/country/types";
 
 const BANNER_SRC = "/images/Bannerrr.png";
 const BANNER_ALT = "سعودي إرساء - منصة سعودية موثوقة للتوعية بصحة المرأة";
+const SAUDI_PILLAR_IMAGE = "/images/adwiyat-ijhad-alhaml-saudi-arabia-cytotec-misoprostol.webp";
+const SAUDI_PILLAR_IMAGE_ALT =
+  "دليل توعوي عن أدوية إجهاض الحمل في السعودية والفرق بين سايتوتك وميزوبروستول والمعلومات الطبية الرسمية";
 
 /** [[label|/path]] → <Link>, everything else stays text. */
 function richText(text: string): ReactNode[] {
@@ -101,6 +104,11 @@ export function CountryCornerstonePage({ spec }: { spec: CountrySpec }) {
     .map((slug) => articles.find((a) => a.slug === slug && !a.noindex))
     .filter((a): a is NonNullable<typeof a> => Boolean(a));
 
+  const heroImage = spec.code === "sa" ? SAUDI_PILLAR_IMAGE : BANNER_SRC;
+  const heroImageAlt = spec.code === "sa" ? SAUDI_PILLAR_IMAGE_ALT : BANNER_ALT;
+  const heroImageWidth = spec.code === "sa" ? 1732 : 1536;
+  const heroImageHeight = spec.code === "sa" ? 908 : 1024;
+
   const crumbs = [
     { name: "محاور المحتوى", path: "/topics" },
     { name: spec.title, path: spec.path },
@@ -112,7 +120,7 @@ export function CountryCornerstonePage({ spec }: { spec: CountrySpec }) {
         title={spec.metaTitle}
         description={spec.metaDescription}
         path={spec.path}
-        image={BANNER_SRC}
+        image={heroImage}
       />
       <JsonLd
         data={[
@@ -123,7 +131,25 @@ export function CountryCornerstonePage({ spec }: { spec: CountrySpec }) {
             url: `${SITE.domain}${spec.path}`,
             inLanguage: "ar",
             description: spec.metaDescription,
+            primaryImageOfPage: {
+              "@type": "ImageObject",
+              contentUrl: `${SITE.domain}${heroImage}`,
+              url: `${SITE.domain}${heroImage}`,
+              caption: heroImageAlt,
+              width: heroImageWidth,
+              height: heroImageHeight,
+            },
             publisher: { "@type": "Organization", name: SITE.name, url: SITE.domain },
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: crumbs.map((crumb, index) => ({
+              "@type": "ListItem",
+              position: index + 1,
+              name: crumb.name,
+              item: `${SITE.domain}${crumb.path}`,
+            })),
           },
           {
             "@context": "https://schema.org",
@@ -150,10 +176,10 @@ export function CountryCornerstonePage({ spec }: { spec: CountrySpec }) {
         <span className="pointer-events-none absolute -bottom-20 -end-10 h-56 w-56 rounded-full bg-accent/20 blur-3xl" aria-hidden="true" />
         <div className="relative flex min-h-[9rem] items-center justify-center">
           <img
-            src={BANNER_SRC}
-            alt={BANNER_ALT}
-            width={1536}
-            height={1024}
+            src={heroImage}
+            alt={heroImageAlt}
+            width={heroImageWidth}
+            height={heroImageHeight}
             loading="eager"
             decoding="async"
             className="max-h-[17rem] w-auto max-w-full rounded-2xl object-contain drop-shadow-[0_18px_35px_rgb(0_0_0/0.45)]"
