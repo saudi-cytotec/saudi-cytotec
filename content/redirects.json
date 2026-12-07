@@ -698,16 +698,16 @@
     },
     {
       "source": "/blog/abortion-medications-saudi-arabia",
-      "destination": "/service-areas",
+      "destination": "/abortion-pills-saudi-arabia",
       "statusCode": 301,
-      "reason": "City/doorway article abortion-medications-saudi-arabia removed - repositioned to women's health platform, consolidated to /service-areas",
+      "reason": "Legacy Saudi pregnancy-medication article consolidated into the canonical Saudi cornerstone page.",
       "createdAt": "2026-09-06"
     },
     {
       "source": "/blog/abortion-medications-saudi-arabia/",
-      "destination": "/service-areas",
+      "destination": "/abortion-pills-saudi-arabia",
       "statusCode": 301,
-      "reason": "City/doorway article abortion-medications-saudi-arabia removed - repositioned to women's health platform, consolidated to /service-areas",
+      "reason": "Legacy Saudi pregnancy-medication article consolidated into the canonical Saudi cornerstone page.",
       "createdAt": "2026-09-06"
     },
     {
