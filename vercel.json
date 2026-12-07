@@ -621,12 +621,12 @@
     },
     {
       "source": "/blog/abortion-medications-saudi-arabia",
-      "destination": "/abortion-pills-saudi-arabia",
+      "destination": "/service-areas",
       "statusCode": 301
     },
     {
       "source": "/blog/abortion-medications-saudi-arabia/",
-      "destination": "/abortion-pills-saudi-arabia",
+      "destination": "/service-areas",
       "statusCode": 301
     },
     {
