@@ -131,7 +131,25 @@ export function CountryCornerstonePage({ spec }: { spec: CountrySpec }) {
             url: `${SITE.domain}${spec.path}`,
             inLanguage: "ar",
             description: spec.metaDescription,
+            primaryImageOfPage: {
+              "@type": "ImageObject",
+              contentUrl: `${SITE.domain}${heroImage}`,
+              url: `${SITE.domain}${heroImage}`,
+              caption: heroImageAlt,
+              width: heroImageWidth,
+              height: heroImageHeight,
+            },
             publisher: { "@type": "Organization", name: SITE.name, url: SITE.domain },
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: crumbs.map((crumb, index) => ({
+              "@type": "ListItem",
+              position: index + 1,
+              name: crumb.name,
+              item: `${SITE.domain}${crumb.path}`,
+            })),
           },
           {
             "@context": "https://schema.org",
