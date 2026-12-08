@@ -22,6 +22,7 @@ export interface MediaItem {
 export const APPROVED_IMAGE_FILES = [
   "/images/Bannerrr.png",
   "/images/adwiyat-ijhad-alhaml-saudi-arabia-cytotec-misoprostol.webp",
+  "/images/adwiyat-ijhad-alhaml-saudi-arabia-cytotec-misoprostol-768.webp",
   "/images/saudiersaa-social-share.png",
 ] as const;
 
