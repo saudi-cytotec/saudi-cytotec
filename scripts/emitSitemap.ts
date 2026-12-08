@@ -43,6 +43,9 @@ interface Entry {
   priority: string;
 }
 
+// Redirect-only legacy routes must never be advertised as canonical sitemap URLs.
+const REDIRECT_ONLY_ROUTES = new Set<string>(["/cytotec-saudi-arabia"]);
+
 const EXTRA_ROUTES: Entry[] = [
   { loc: "/topics", changefreq: "weekly", priority: "0.9" },
   { loc: "/service-areas", changefreq: "monthly", priority: "0.8" },
@@ -95,6 +98,7 @@ export function emitSitemap(): Plugin {
 
       // Static editorial pages.
       for (const page of staticPages) {
+        if (REDIRECT_ONLY_ROUTES.has(page.path)) continue;
         push({ loc: page.path, changefreq: "monthly", priority: page.path.startsWith("/medical") ? "0.9" : "0.8" });
       }
 
