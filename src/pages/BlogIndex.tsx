@@ -77,16 +77,19 @@ export function BlogIndex() {
         <p className="text-sm text-ink-soft">{filtered.length} مقالاً</p>
       </div>
 
-      <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-        {filtered.length ? (
-          filtered.map((article) => <ArticleCard key={article.slug} article={article} />)
-        ) : (
-          <div className="card-premium col-span-full px-6 py-14 text-center text-ink-soft">
-            <p className="font-display text-lg font-bold text-brand-deep">لا توجد مقالات مطابقة</p>
-            <p className="mt-2 text-sm">جرّبي كلمة أعم مثل «أمان» أو «حمل»، أو غيّري الفئة.</p>
-          </div>
-        )}
-      </div>
+      <section aria-labelledby="blog-articles-heading">
+        <h2 id="blog-articles-heading" className="sr-only">قائمة المقالات التعليمية</h2>
+        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {filtered.length ? (
+            filtered.map((article) => <ArticleCard key={article.slug} article={article} />)
+          ) : (
+            <div className="card-premium col-span-full px-6 py-14 text-center text-ink-soft">
+              <p className="font-display text-lg font-bold text-brand-deep">لا توجد مقالات مطابقة</p>
+              <p className="mt-2 text-sm">جرّبي كلمة أعم مثل «أمان» أو «حمل»، أو غيّري الفئة.</p>
+            </div>
+          )}
+        </div>
+      </section>
 
       <CareReferral />
       <Link to="/" className="inline-flex items-center gap-2 text-sm font-bold text-brand transition hover:text-accent">
