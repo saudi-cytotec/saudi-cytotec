@@ -48,7 +48,6 @@ export function SitewideBottomWhatsAppBanner() {
         target="_blank"
         rel="noopener noreferrer"
         className="group flex items-center gap-3 overflow-hidden rounded-2xl border border-[#bbf7d0] bg-gradient-to-l from-[#f0fdf4] to-white p-3 shadow-sm transition hover:shadow-md sm:gap-5 sm:p-4"
-        aria-label={`واتساب ${WHATSAPP_NUMBER_DISPLAY} للاستفسارات التحريرية العامة`}
       >
         <img
           src={IMAGE}

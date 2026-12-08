@@ -38,7 +38,7 @@ export function CareReferral({ compact = false }: { compact?: boolean }) {
               {entry.lines.map((line) => (
                 <>
                   <dt className="text-sm text-ink-soft">{line.label}</dt>
-                  <dd dir="ltr" className="font-mono text-base font-bold text-accent">
+                  <dd dir="ltr" className="font-mono text-base font-bold text-brand">
                     {line.value}
                     {line.note ? <span dir="rtl" className="mr-2 font-sans text-xs font-normal text-ink-soft">({line.note})</span> : null}
                   </dd>
