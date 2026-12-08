@@ -68,6 +68,14 @@ if (!fs.existsSync(homeFile)) {
 const homeHtml = fs.readFileSync(homeFile, "utf8");
 const homeHead = ((homeHtml.match(/<head>([\s\S]*?)<\/head>/) || [])[1] || "").replace(/<script[\s\S]*?<\/script>/g, "");
 const homeTitle = (homeHead.match(/<title>([^<]*)<\/title>/) || [])[1] || "";
+const sourceIndex = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
+const sourceTitle = (sourceIndex.match(/<title>([^<]*)<\/title>/) || [])[1] || "";
+const sourceDescription = (sourceIndex.match(/<meta name="description" content="([^"]*)"/) || [])[1] || "";
+const sourceOgTitle = (sourceIndex.match(/<meta property="og:title" content="([^"]*)"/) || [])[1] || "";
+const sourceOgDescription = (sourceIndex.match(/<meta property="og:description" content="([^"]*)"/) || [])[1] || "";
+const renderedHomeDescription = (homeHead.match(/<meta name="description" content="([^"]*)"/) || [])[1] || "";
+const renderedHomeOgTitle = (homeHead.match(/<meta property="og:title" content="([^"]*)"/) || [])[1] || "";
+const renderedHomeOgDescription = (homeHead.match(/<meta property="og:description" content="([^"]*)"/) || [])[1] || "";
 
 let missing = 0;
 let titleIssues = 0;
@@ -149,6 +157,7 @@ for (const p of allPaths) {
   if (waDigits.some((d) => d !== APPROVED_WA)) waIssues++;
 }
 
+report("static index metadata matches prerendered homepage", sourceTitle === homeTitle && sourceDescription === renderedHomeDescription && sourceOgTitle === renderedHomeOgTitle && sourceOgDescription === renderedHomeOgDescription, sourceTitle === homeTitle && sourceDescription === renderedHomeDescription && sourceOgTitle === renderedHomeOgTitle && sourceOgDescription === renderedHomeOgDescription ? "index.html and rendered home title, description and OG tags match" : "index.html metadata differs from the prerendered homepage");
 report("per-route static files exist", missing === 0, missing === 0 ? `all ${allPaths.length} pages have a dist file` : `${missing} missing`);
 report("real rendered content in #root", contentIssues === 0, contentIssues === 0 ? "no page is placeholder-only" : `${contentIssues} pages look placeholder-only`);
 report("exactly one H1 per page", h1Issues === 0, h1Issues === 0 ? `${allPaths.length}/${allPaths.length} pages` : `${h1Issues} pages with !=1 h1: ${badH1Samples.join("; ")}`);
