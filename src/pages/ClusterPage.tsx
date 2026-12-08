@@ -96,11 +96,14 @@ export function ClusterPage() {
         </section>
       ) : null}
 
-      <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-        {list.map((article) => (
-          <ArticleCard key={article.slug} article={article} />
-        ))}
-      </div>
+      <section aria-labelledby="cluster-articles-heading">
+        <h2 id="cluster-articles-heading" className="sr-only">مقالات هذا المحور</h2>
+        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {list.map((article) => (
+            <ArticleCard key={article.slug} article={article} />
+          ))}
+        </div>
+      </section>
 
       <CareReferral />
       <Link to="/blog" className="inline-flex items-center gap-2 text-sm font-bold text-brand transition hover:text-accent">
