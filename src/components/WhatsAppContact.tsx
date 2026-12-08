@@ -185,18 +185,17 @@ export function WhatsAppFloat() {
       href={WHATSAPP_URL}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`واتساب ${WHATSAPP_NUMBER_DISPLAY} — ${WHATSAPP_NUMBER_RAW}`}
+      aria-label={`واتساب — استفسارات ${WHATSAPP_NUMBER_DISPLAY} — ${WHATSAPP_NUMBER_RAW}`}
       className="fixed bottom-4 left-4 z-50 flex h-14 items-center rounded-full bg-[#16a34a] text-white shadow-lg ring-1 ring-[#15803d] transition hover:bg-[#15803d] hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#16a34a] focus-visible:ring-offset-2 md:bottom-6 md:left-6"
       style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
     >
       <span className="grid h-14 w-14 shrink-0 place-items-center md:h-12 md:w-12">
         <WhatsAppIcon className="h-7 w-7" />
       </span>
-      <span className="hidden flex-col items-start md:flex" aria-hidden="true">
+      <span className="hidden flex-col items-start md:flex">
         <span className="pl-4 text-[11px] font-bold leading-4">واتساب — استفسارات</span>
         <span dir="ltr" className="pl-4 pr-4 font-mono text-xs font-bold leading-5">{WHATSAPP_NUMBER_RAW}</span>
       </span>
-      <span className="sr-only">واتساب {WHATSAPP_NUMBER_DISPLAY} — {WHATSAPP_NUMBER_RAW}</span>
     </a>
   );
 }
