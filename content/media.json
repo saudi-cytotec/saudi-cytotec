@@ -8,6 +8,46 @@
       "height": 0,
       "bytes": 1482699,
       "uploadedAt": "2026-11-03T11:00:00.000Z"
+    },
+    {
+      "file": "/media/hero.jpg",
+      "alt": "صورة توضيحية عامة للمعلومات الدوائية",
+      "width": 1200,
+      "height": 675,
+      "bytes": 115540,
+      "uploadedAt": "2026-12-08"
+    },
+    {
+      "file": "/media/safety.jpg",
+      "alt": "صورة توضيحية عن الأمان الدوائي والتحذيرات",
+      "width": 900,
+      "height": 1200,
+      "bytes": 134420,
+      "uploadedAt": "2026-12-08"
+    },
+    {
+      "file": "/media/sources.jpg",
+      "alt": "صورة توضيحية للمصادر والمراجع الطبية",
+      "width": 900,
+      "height": 1200,
+      "bytes": 140485,
+      "uploadedAt": "2026-12-08"
+    },
+    {
+      "file": "/media/emergency.jpg",
+      "alt": "صورة توضيحية للرعاية الطبية العاجلة",
+      "width": 1200,
+      "height": 900,
+      "bytes": 77017,
+      "uploadedAt": "2026-12-08"
+    },
+    {
+      "file": "/media/womens-health.jpg",
+      "alt": "صورة توضيحية لصحة المرأة",
+      "width": 900,
+      "height": 1200,
+      "bytes": 117805,
+      "uploadedAt": "2026-12-08"
     }
   ]
 }
