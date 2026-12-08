@@ -181,7 +181,7 @@ export default function HomeDeferredSections() {
                   <span className="min-w-0">
                     <span className="block text-sm font-bold text-brand-deep transition group-hover:text-brand">{service.title}</span>
                     <span className="mt-1 block text-xs leading-6 text-ink-soft">{service.text}</span>
-                    <span className="mt-1.5 inline-block text-[11px] font-bold text-accent">{service.label} ←</span>
+                    <span className="mt-1.5 inline-block text-[11px] font-bold text-brand">{service.label} ←</span>
                   </span>
                 </Link>
               );
