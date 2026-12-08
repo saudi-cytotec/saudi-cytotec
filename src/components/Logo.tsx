@@ -1,26 +1,23 @@
-import { useState } from "react";
+import { IconHeartPulse } from "./icons";
 
-/**
- * Brand logo — supplied Saudiersaa asset.
- * A text wordmark remains visible if the image cannot be loaded.
- */
 export const LOGO_SRC = "/images/saudiersaa-logo.webp";
-export const LOGO_ALT = "شعار سايتوتك في السعودية";
+export const LOGO_ALT = "شعار سعودي إرساء للمعلومات الصحية";
 
 export function Wordmark({ className = "", tone = "dark" }: { className?: string; tone?: "dark" | "light" }) {
   return (
     <span className={`leading-none ${className}`}>
-      <span dir="ltr" className="font-display block text-[1.65rem] font-extrabold tracking-tight">
-        <span className="text-accent">saudi</span>
-        <span className={tone === "light" ? "text-white" : "text-brand"}>ersaa</span>
+      <span dir="ltr" className="block font-display text-[1.25rem] font-extrabold tracking-tight sm:text-[1.4rem]">
+        <span className={tone === "light" ? "text-white" : "text-accent"}>saudi</span>
+        <span className={tone === "light" ? "text-white/90" : "text-brand"}>ersaa</span>
       </span>
-      <span className={`mt-1 block text-[11px] font-semibold ${tone === "light" ? "text-white/70" : "text-ink-soft"}`}>
-        سايتوتك في السعودية
+      <span className={`mt-1 block text-[10px] font-semibold ${tone === "light" ? "text-white/75" : "text-ink-soft"}`}>
+        معلومات صحية موثوقة
       </span>
     </span>
   );
 }
 
+/** Always-visible compact brand mark; does not rely on a blank image asset. */
 export function BrandLogo({
   className = "h-14",
   plateClass = "rounded-xl",
@@ -30,26 +27,13 @@ export function BrandLogo({
   plateClass?: string;
   tone?: "dark" | "light";
 }) {
-  const [imageFailed, setImageFailed] = useState(false);
-
   return (
-    <span className={`inline-flex min-w-[3.5rem] items-center justify-center overflow-hidden ${plateClass} bg-brand-deep ring-1 ring-white/15 ${className}`}>
-      {imageFailed ? (
-        <span className="px-3 py-2 text-center">
-          <Wordmark tone={tone} />
-        </span>
-      ) : (
-        <img
-          src={LOGO_SRC}
-          alt={LOGO_ALT}
-          width={192}
-          height={192}
-          decoding="async"
-          fetchPriority="high"
-          onError={() => setImageFailed(true)}
-          className="h-full w-auto max-w-full object-contain"
-        />
-      )}
+    <span
+      className={`inline-flex min-w-[4.2rem] items-center justify-center gap-1.5 overflow-hidden border border-brand/10 bg-white px-2.5 py-2 shadow-sm ${plateClass} ${className}`}
+      aria-label={LOGO_ALT}
+    >
+      <IconHeartPulse className="h-6 w-6 shrink-0 text-accent" />
+      <Wordmark tone={tone} />
     </span>
   );
 }
