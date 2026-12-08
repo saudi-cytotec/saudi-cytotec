@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useMemo, useState, type ReactNode
 import type { Article, ContentMapItem, ManagedArticle, NotFoundEntry, RedirectRule, SiteSettings } from "../types";
 import { sanitizeArticleImages } from "../utils/images";
 import { selectableImagePaths } from "../data/media";
-import { effectiveRedirectRules, loadState, saveState, type CmsState } from "./storage";
+import { effectiveRedirectRules, loadBaseState, loadState, saveState, type CmsState } from "./storage";
 
 interface CatalogValue {
   articles: Article[]; managed: ManagedArticle[]; map: ContentMapItem[]; settings: SiteSettings;
@@ -16,7 +16,7 @@ const CatalogContext = createContext<CatalogValue | null>(null);
 export function CatalogProvider({ children }: { children: ReactNode }) {
   // Match the prerendered catalog on the first client render to prevent
   // hydrateRoot from throwing away the static HTML and delaying LCP.
-  const [state, setState] = useState<CmsState>(() => loadState());
+  const [state, setState] = useState<CmsState>(() => loadBaseState());
   const [ready, setReady] = useState(false);
   useEffect(() => { setState(loadState()); setReady(true); }, []);
   useEffect(() => { if (ready) saveState(state); }, [state, ready]);
