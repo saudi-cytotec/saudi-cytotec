@@ -19,10 +19,8 @@ import { WHATSAPP_NUMBER_RAW, WHATSAPP_URL } from "../data/conversion";
 import { HOME_SEO } from "../data/home";
 import { SITE } from "../data/site";
 
-const HERO_BANNER_SRC = "/images/adwiyat-ijhad-alhaml-saudi-arabia-cytotec-misoprostol.webp";
-const HERO_BANNER_ALT = "أدوية إجهاض الحمل — سايتوتك وميزوبروستول 200 ومعلومات طبية موثوقة";
-const HERO_TRANSPARENT_PIXEL =
-  "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==";
+const HERO_BANNER_SRC = "/images/Bannerrr.png";
+const HERO_BANNER_ALT = "بانر تعريفي عن صحة المرأة والمعلومات الطبية الموثوقة في السعودية";
 
 const HomeDeferredSections = lazy(() => import("./HomeDeferredSections"));
 
@@ -52,26 +50,17 @@ function HeroBrandPanel() {
           {missing ? (
             <Wordmark tone="light" className="text-center" />
           ) : (
-            <>
-              <div className="sm:hidden">
-                <Wordmark tone="light" className="text-center" />
-              </div>
-              <picture>
-                <source media="(min-width: 640px)" srcSet={HERO_BANNER_SRC} />
-                <img
-                  src={HERO_TRANSPARENT_PIXEL}
-                  alt=""
-                  width={1732}
-                  height={908}
-                  loading="eager"
-                  decoding="async"
-                  fetchPriority="high"
-                  aria-hidden="true"
-                  className="hidden max-h-[17rem] w-auto object-contain drop-shadow-[0_18px_35px_rgb(0_0_0/0.45)] sm:block sm:max-h-[20rem]"
-                  onError={() => setMissing(true)}
-                />
-              </picture>
-            </>
+            <img
+              src={HERO_BANNER_SRC}
+              alt={HERO_BANNER_ALT}
+              width={1732}
+              height={908}
+              loading="eager"
+              decoding="async"
+              fetchPriority="high"
+              className="max-h-[17rem] w-full object-contain drop-shadow-[0_18px_35px_rgb(0_0_0/0.45)] sm:max-h-[20rem]"
+              onError={() => setMissing(true)}
+            />
           )}
         </div>
       </div>
@@ -107,7 +96,7 @@ export function Home() {
 
   return (
     <div className="mx-auto max-w-7xl space-y-12 px-4 py-8 md:space-y-16 md:py-10">
-      <Seo title={HOME_SEO.title} description={HOME_SEO.description} path="/" absoluteTitle />
+      <Seo title={HOME_SEO.title} description={HOME_SEO.description} path="/" absoluteTitle keywords="أدوية إجهاض الحمل في السعودية, حبوب إجهاض الحمل في السعودية, حبوب الإجهاض, سايتوتك, ميزوبروستول, ميفيبريستون, معلومات طبية عن أدوية الحمل, الأمان الدوائي" />
       <JsonLd
         data={[
           {

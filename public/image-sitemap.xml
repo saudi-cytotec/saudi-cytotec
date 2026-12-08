@@ -6,11 +6,21 @@
     <image:image><image:loc>https://saudiersaa.com/images/Bannerrr.png</image:loc></image:image>
     <image:image><image:loc>https://saudiersaa.com/images/adwiyat-ijhad-alhaml-saudi-arabia-cytotec-misoprostol.webp</image:loc></image:image>
     <image:image><image:loc>https://saudiersaa.com/images/saudiersaa-social-share.png</image:loc></image:image>
-  </url>
+  
+    <image:image>
+      <image:loc>https://saudiersaa.com/media/حبوب-اجهاض-الحمل-في-السعودية.webp</image:loc>
+      <image:title>دليل أدوية إجهاض الحمل في السعودية – صورة توضيحية</image:title>
+      <image:caption>صورة توضيحية مرافقة لمحتوى التوعية الطبية، ولا تعني توفر الدواء أو التوصية باستخدامه</image:caption>
+    </image:image></url>
   <url>
     <loc>https://saudiersaa.com/what-is-cytotec</loc>
     <image:image><image:loc>https://saudiersaa.com/images/saudiersaa-logo.webp</image:loc></image:image>
-  </url>
+  
+    <image:image>
+      <image:loc>https://saudiersaa.com/media/hero.jpg</image:loc>
+      <image:title>ما هو سايتوتك؟ – صورة توضيحية</image:title>
+      <image:caption>صورة توضيحية لمقال تعريفي عن المعلومات الدوائية</image:caption>
+    </image:image></url>
   <url>
     <loc>https://saudiersaa.com/misoprostol</loc>
     <image:image><image:loc>https://saudiersaa.com/images/saudiersaa-logo.webp</image:loc></image:image>
@@ -22,7 +32,12 @@
   <url>
     <loc>https://saudiersaa.com/safety</loc>
     <image:image><image:loc>https://saudiersaa.com/images/saudiersaa-logo.webp</image:loc></image:image>
-  </url>
+  
+    <image:image>
+      <image:loc>https://saudiersaa.com/media/safety.jpg</image:loc>
+      <image:title>الأمان الدوائي والتحذيرات</image:title>
+      <image:caption>صورة توضيحية لصفحة الأمان الدوائي</image:caption>
+    </image:image></url>
   <url>
     <loc>https://saudiersaa.com/side-effects</loc>
     <image:image><image:loc>https://saudiersaa.com/images/saudiersaa-logo.webp</image:loc></image:image>
@@ -30,7 +45,12 @@
   <url>
     <loc>https://saudiersaa.com/when-to-see-doctor</loc>
     <image:image><image:loc>https://saudiersaa.com/images/saudiersaa-logo.webp</image:loc></image:image>
-  </url>
+  
+    <image:image>
+      <image:loc>https://saudiersaa.com/media/emergency.jpg</image:loc>
+      <image:title>متى تراجعين الطبيب والطوارئ</image:title>
+      <image:caption>صورة توضيحية لمعلومات الرعاية الطبية العاجلة</image:caption>
+    </image:image></url>
   <url>
     <loc>https://saudiersaa.com/faq</loc>
     <image:image><image:loc>https://saudiersaa.com/images/saudiersaa-logo.webp</image:loc></image:image>
@@ -38,7 +58,12 @@
   <url>
     <loc>https://saudiersaa.com/womens-health</loc>
     <image:image><image:loc>https://saudiersaa.com/images/saudiersaa-logo.webp</image:loc></image:image>
-  </url>
+  
+    <image:image>
+      <image:loc>https://saudiersaa.com/media/womens-health.jpg</image:loc>
+      <image:title>صحة المرأة</image:title>
+      <image:caption>صورة توضيحية لمحتوى صحة المرأة</image:caption>
+    </image:image></url>
   <url>
     <loc>https://saudiersaa.com/early-pregnancy</loc>
     <image:image><image:loc>https://saudiersaa.com/images/saudiersaa-logo.webp</image:loc></image:image>
@@ -46,7 +71,12 @@
   <url>
     <loc>https://saudiersaa.com/medical-sources</loc>
     <image:image><image:loc>https://saudiersaa.com/images/saudiersaa-logo.webp</image:loc></image:image>
-  </url>
+  
+    <image:image>
+      <image:loc>https://saudiersaa.com/media/sources.jpg</image:loc>
+      <image:title>المصادر الطبية الموثوقة</image:title>
+      <image:caption>صورة توضيحية للمراجع والمصادر الطبية</image:caption>
+    </image:image></url>
   <url>
     <loc>https://saudiersaa.com/about</loc>
     <image:image><image:loc>https://saudiersaa.com/images/saudiersaa-logo.webp</image:loc></image:image>

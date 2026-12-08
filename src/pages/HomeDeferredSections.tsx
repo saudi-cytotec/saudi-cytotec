@@ -100,6 +100,29 @@ export default function HomeDeferredSections() {
       </section>
 
 
+      <section className="defer-render grid items-center gap-6 overflow-hidden rounded-[1.75rem] border border-line bg-paper p-5 shadow-sm md:grid-cols-[0.9fr_1.1fr] md:p-7" aria-labelledby="saudi-medication-guide">
+        <div className="overflow-hidden rounded-2xl bg-cream">
+          <img
+            src="/media/حبوب-اجهاض-الحمل-في-السعودية.webp"
+            alt="صورة توضيحية ضمن دليل التوعية الطبية عن أدوية إجهاض الحمل في السعودية"
+            loading="lazy"
+            decoding="async"
+            className="max-h-[19rem] w-full object-contain"
+          />
+        </div>
+        <div>
+          <p className="text-xs font-bold text-accent">دليل معلومات طبي موثوق</p>
+          <h2 id="saudi-medication-guide" className={SECTION_HEADING}>أدوية إجهاض الحمل في السعودية: معلومات وتحذيرات طبية</h2>
+          <p className="mt-3 text-sm leading-8 text-ink-soft">
+            يشرح الدليل المصطلحات الدوائية الشائعة مثل سايتوتك وميزوبروستول وميفيبريستون، ويفرق بين المعلومة العامة والتقييم الطبي الفردي، مع توضيح التحذيرات ومتى يجب طلب الرعاية. الصورة توضيحية ولا تعني توفر دواء أو التوصية باستخدامه.
+          </p>
+          <Link to="/abortion-pills-saudi-arabia" className="mt-4 inline-flex items-center gap-2 rounded-full bg-brand px-5 py-3 text-sm font-bold text-white transition hover:bg-brand-deep">
+            قراءة الدليل التوعوي
+            <IconArrowLeft className="h-4 w-4" />
+          </Link>
+        </div>
+      </section>
+
       {/* ── 2. سايتوتك في السعودية ───────────────────────────────────────── */}
       <section className="defer-render grid gap-6 lg:grid-cols-[1.2fr_0.8fr]" aria-labelledby="cytotec-section">
         <div className="card-premium scroll-mt-32 p-6 md:p-7">

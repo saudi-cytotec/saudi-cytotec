@@ -9,7 +9,7 @@ export function SitemapPage() {
   const articles = publicArticles;
   return (
     <div className="mx-auto max-w-5xl px-4 py-8">
-      <Seo title="خريطة الموقع" description="قائمة صفحات الموقع التعليمية والمقالات والمجموعات." path="/sitemap" />
+      <Seo title="خريطة الموقع" description="قائمة منظمة بصفحات الموقع التعليمية والمقالات والمحاور، لتسهيل الوصول إلى المعلومات الصحية والدوائية ومصادرها." path="/sitemap" />
       <Breadcrumbs items={[{ name: "خريطة الموقع", path: "/sitemap" }]} />
       <h1 className="mt-5 text-4xl font-bold text-teal-deep">خريطة الموقع</h1>
       <section className="mt-8">
