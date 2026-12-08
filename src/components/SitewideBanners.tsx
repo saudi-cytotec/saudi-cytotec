@@ -27,6 +27,8 @@ export function SitewideTopImageBanner() {
       >
         <img
           src={IMAGE}
+          srcSet="/images/adwiyat-ijhad-alhaml-saudi-arabia-cytotec-misoprostol-768.webp 768w, /images/adwiyat-ijhad-alhaml-saudi-arabia-cytotec-misoprostol.webp 1732w"
+          sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1280px) calc(100vw - 32px), 1200px"
           alt="دليل توعوي عن أدوية إجهاض الحمل في السعودية وحبوب الإجهاض والمعلومات الطبية المرتبطة بها"
           width={1732}
           height={908}
@@ -52,6 +54,8 @@ export function SitewideBottomWhatsAppBanner() {
       >
         <img
           src={IMAGE}
+          srcSet="/images/adwiyat-ijhad-alhaml-saudi-arabia-cytotec-misoprostol-768.webp 768w, /images/adwiyat-ijhad-alhaml-saudi-arabia-cytotec-misoprostol.webp 1732w"
+          sizes="144px"
           alt=""
           width={220}
           height={116}
