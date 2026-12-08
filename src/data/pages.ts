@@ -6,6 +6,9 @@ import { saudiCytotecSeoPage } from "./saudiCytotecSeoPage";
 export const staticPages: StaticPage[] = [
   {
     path: "/what-is-cytotec",
+    image: "/media/hero.jpg",
+    imageAlt: "صورة توضيحية عامة للمعلومات الدوائية",
+
     title: "ما هو سايتوتك؟ معلومات توعوية",
     h1: "ما هو سايتوتك؟ تعريف توعوي للاسم التجاري ضمن التوعية الدوائية",
     metaTitle: "ما هو سايتوتك في السعودية؟ تعريف حبوب سايتوتك وميزوبروستول",
@@ -93,6 +96,9 @@ export const staticPages: StaticPage[] = [
   },
   {
     path: "/safety",
+    image: "/media/safety.jpg",
+    imageAlt: "صورة توضيحية عن الأمان الدوائي والتحذيرات",
+
     title: "الأمان الدوائي والتحذيرات - دليل سلامة",
     h1: "الأمان الدوائي والتحذيرات - دليل التوعية",
     metaTitle: "أمان سايتوتك وميزوبروستول في السعودية | التحذيرات",
@@ -147,6 +153,9 @@ export const staticPages: StaticPage[] = [
   },
   {
     path: "/when-to-see-doctor",
+    image: "/media/emergency.jpg",
+    imageAlt: "صورة توضيحية للرعاية الطبية العاجلة",
+
     title: "متى تراجعين الطبيب والطوارئ",
     h1: "متى تراجعين الطبيب أو الطوارئ - دليل صحة المرأة",
     metaTitle: "متى تراجعين الطبيب بعد أعراض مرتبطة بسايتوتك؟ | السعودية",
@@ -197,6 +206,9 @@ export const staticPages: StaticPage[] = [
   },
   {
     path: "/womens-health",
+    image: "/media/womens-health.jpg",
+    imageAlt: "صورة توضيحية لصحة المرأة",
+
     title: "صحة المرأة - المنصة الرئيسية",
     h1: "سايتوتك في السعودية: دليل التوعية الشامل",
     metaTitle: "سايتوتك في السعودية | دليل شامل - معلومات موثوقة",
@@ -246,6 +258,9 @@ export const staticPages: StaticPage[] = [
   },
   {
     path: "/medical-sources",
+    image: "/media/sources.jpg",
+    imageAlt: "صورة توضيحية للمصادر والمراجع الطبية",
+
     title: "المصادر الطبية الموثوقة",
     h1: "كيف نختار المصادر الطبية في منصة سايتوتك في السعودية",
     metaTitle: "المصادر الطبية الموثوقة | سايتوتك في السعودية",
