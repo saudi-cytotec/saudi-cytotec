@@ -22,12 +22,12 @@
 
 export const HOME_SEO = {
   /** Rendered <title> and og:title — the approved homepage title. */
-  title: "سايتوتك في السعودية | وكيل Pfizer الرسمي",
-  /** Visible <h1> — identical to the title by editorial decision. */
-  h1: "سايتوتك في السعودية | وكيل Pfizer الرسمي",
-  /** Meta description: one natural mention of each core term. */
+  title: "أدوية إجهاض الحمل في السعودية | معلومات طبية موثوقة",
+  /** Visible <h1> — matches the main informational search intent. */
+  h1: "أدوية إجهاض الحمل في السعودية | معلومات طبية موثوقة",
+  /** Natural language coverage of the core informational queries. */
   description:
-    "دليل توعوي عن حبوب إجهاض الحمل في السعودية ومعلومات سايتوتك وميزوبروستول وميفيبرستون: التعريف، الأمان والتحذيرات، الصرف النظامي، ومصادر صحية موثوقة.",
+    "معلومات طبية توعوية عن أدوية إجهاض الحمل في السعودية وحبوب الإجهاض: الفرق بين سايتوتك وميزوبروستول وميفيبريستون، التحذيرات، الأمان الدوائي، ومتى تلزم مراجعة الطبيب. لا نوفر أدوية أو وصفات أو تعليمات استخدام.",
 } as const;
 
 export interface HomeLink {
