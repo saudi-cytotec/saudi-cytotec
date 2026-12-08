@@ -19,8 +19,8 @@ import { WHATSAPP_NUMBER_RAW, WHATSAPP_URL } from "../data/conversion";
 import { HOME_SEO } from "../data/home";
 import { SITE } from "../data/site";
 
-const HERO_BANNER_SRC = "/images/adwiyat-ijhad-alhaml-saudi-arabia-cytotec-misoprostol.webp";
-const HERO_BANNER_ALT = "أدوية إجهاض الحمل — سايتوتك وميزوبروستول 200 ومعلومات طبية موثوقة";
+const HERO_BANNER_SRC = "/images/Bannerrr.png";
+const HERO_BANNER_ALT = "بانر تعريفي عن صحة المرأة والمعلومات الطبية الموثوقة في السعودية";
 
 const HomeDeferredSections = lazy(() => import("./HomeDeferredSections"));
 
