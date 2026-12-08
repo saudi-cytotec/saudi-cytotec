@@ -4,7 +4,7 @@ import {
   whatsappUrlWithText,
 } from "../data/conversion";
 
-const IMAGE = "/images/adwiyat-ijhad-alhaml-saudi-arabia-cytotec-misoprostol.webp";
+const IMAGE = "/images/adwiyat-ijhad-alhaml-saudi-arabia-cytotec-misoprostol-768.webp";
 const CONTACT_URL = whatsappUrlWithText(
   "استفسار تحريري عام عن المعلومات الطبية المنشورة في موقع سعودي إرساء",
 );

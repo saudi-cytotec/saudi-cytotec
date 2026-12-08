@@ -37,6 +37,12 @@ const APPROVED = [
   "/images/saudiersaa-social-share.png",
 ];
 
+// Generated responsive derivative of the approved Saudi banner.
+const RESPONSIVE_DERIVATIVES = [
+  "/images/adwiyat-ijhad-alhaml-saudi-arabia-cytotec-misoprostol-768.webp",
+];
+const ALLOWED_PERMANENT = [...APPROVED, ...RESPONSIVE_DERIVATIVES];
+
 /** Admin-uploaded CMS media: registered in content/media.json, served from /media/. */
 const REGISTERED_UPLOADS = (() => {
   try {
@@ -55,7 +61,7 @@ const normalizeRef = (ref) => {
   }
 };
 
-const isAllowedRef = (ref) => APPROVED.includes(ref) || ref === "/images/saudiersaa-logo.webp" || REGISTERED_UPLOADS.includes(ref);
+const isAllowedRef = (ref) => ALLOWED_PERMANENT.includes(ref) || REGISTERED_UPLOADS.includes(ref);
 
 const failures = [];
 const pass = (label, detail = "") => console.log(`  [PASS] ${label}${detail ? ` — ${detail}` : ""}`);
@@ -86,24 +92,24 @@ console.log("IMAGE ASSET AUDIT — saudiersaa.com\n");
     .filter((f) => IMAGE_EXT.test(f));
   const permanent = files.filter((f) => !f.startsWith("public/media/"));
   const uploads = files.filter((f) => f.startsWith("public/media/"));
-  const unapproved = permanent.filter((f) => !APPROVED.includes("/" + f.replace(/^public\//, "")));
-  const onDisk = new Set(APPROVED.filter((a) => fs.existsSync(path.join(ROOT, "public", a.replace(/^\//, "")))));
+  const unapproved = permanent.filter((f) => !ALLOWED_PERMANENT.includes("/" + f.replace(/^public\//, "")));
+  const onDisk = new Set(ALLOWED_PERMANENT.filter((a) => fs.existsSync(path.join(ROOT, "public", a.replace(/^\//, "")))));
   pass(
     "Approved asset files exist",
-    `${onDisk.size}/${APPROVED.length} exist (${APPROVED.filter((a) => onDisk.has(a)).join(", ")})`,
+    `${onDisk.size}/${ALLOWED_PERMANENT.length} approved + responsive files exist`,
   );
-  if (onDisk.size !== APPROVED.length) {
-    fail(`All ${APPROVED.length} approved asset files exist`, `missing: ${APPROVED.filter((a) => !onDisk.has(a)).join(", ")}`);
+  if (onDisk.size !== ALLOWED_PERMANENT.length) {
+    fail(`All ${ALLOWED_PERMANENT.length} approved + responsive asset files exist`, `missing: ${ALLOWED_PERMANENT.filter((a) => !onDisk.has(a)).join(", ")}`);
   }
   if (unapproved.length === 0) {
     pass("Only approved permanent image files in public/images", `${permanent.length} files, all approved`);
   } else {
     fail("Only approved permanent image files in public/images", `${unapproved.length} extra: ${unapproved.join(", ")}`);
   }
-  if (permanent.length > APPROVED.length) {
-    fail(`Permanent image file count = ${APPROVED.length}`, `found ${permanent.length}`);
+  if (permanent.length > ALLOWED_PERMANENT.length) {
+    fail(`Permanent image file count = ${ALLOWED_PERMANENT.length}`, `found ${permanent.length}`);
   } else {
-    pass(`Permanent image file count = ${APPROVED.length}`, `${permanent.length} files`);
+    pass(`Permanent image file count = ${ALLOWED_PERMANENT.length}`, `${permanent.length} files`);
   }
 
   const uploadPaths = uploads.map((f) => "/" + f.replace(/^public\//, ""));

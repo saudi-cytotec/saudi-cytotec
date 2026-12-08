@@ -268,6 +268,7 @@ const APPROVED_ASSETS = new Set([
   "/images/saudiersaa-logo.webp",
   "/images/Bannerrr.png",
   "/images/adwiyat-ijhad-alhaml-saudi-arabia-cytotec-misoprostol.webp",
+  "/images/adwiyat-ijhad-alhaml-saudi-arabia-cytotec-misoprostol-768.webp",
   "/images/saudiersaa-social-share.png",
   "/images/site-medical-banner.png",
   "/images/site-consultation-banner.png",
