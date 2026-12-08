@@ -91,10 +91,10 @@ export default function HomeDeferredSections() {
             <span className="mt-1 block font-display text-base font-extrabold">السلامة والتحذيرات</span>
             <span className="mt-2 block text-xs leading-5 text-white/75">متى تحتاجين إلى رعاية طبية</span>
           </Link>
-          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="group rounded-2xl bg-[#16a34a] p-4 text-white shadow-lg transition hover:bg-[#15803d]">
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="group rounded-2xl bg-[#0f6b4a] p-4 text-white shadow-lg transition hover:bg-[#0a4a33]">
             <span className="flex items-center gap-2 text-xs font-bold text-white/85"><WhatsAppIcon className="h-4 w-4" /> تواصل مباشر</span>
             <span className="mt-1 block font-display text-base font-extrabold">استفسري عبر واتساب</span>
-            <span dir="ltr" className="mt-2 block text-xs font-mono font-bold text-white/90">{WHATSAPP_NUMBER_RAW}</span>
+            <span dir="ltr" className="mt-2 block text-xs font-mono font-bold text-white">{WHATSAPP_NUMBER_RAW}</span>
           </a>
         </div>
       </section>
