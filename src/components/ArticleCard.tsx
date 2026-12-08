@@ -30,14 +30,14 @@ export function ArticleCard({ article }: { article: ArticleSummary }) {
       <div className="flex flex-1 flex-col p-5">
         <p className="text-xs font-bold text-sky">{cluster.title}</p>
         <h3 className="mt-2 font-display text-[1.08rem] font-bold leading-8 text-brand-deep">
-          <Link to={`/blog/${article.slug}`} className="transition group-hover:text-brand">
+          <Link to={`/blog/${article.slug}`} className="inline-block min-h-6 py-0.5 transition group-hover:text-brand">
             {article.title}
           </Link>
         </h3>
         <p className="mt-2 flex-1 text-sm leading-7 text-ink-soft line-clamp-3">{article.excerpt}</p>
         <Link
           to={`/blog/${article.slug}`}
-          className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-accent transition hover:text-accent-deep"
+          className="mt-4 inline-flex min-h-7 items-center gap-1.5 py-1 text-sm font-bold text-brand transition hover:text-brand-deep"
         >
           اقرأ المقال
           <IconArrowLeft className="h-4 w-4" />
