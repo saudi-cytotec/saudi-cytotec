@@ -110,6 +110,10 @@ function sanitizeMapRows(rows: unknown): ContentMapItem[] {
   );
 }
 
+export function loadBaseState(): CmsState {
+  return emptyState();
+}
+
 export function loadState(): CmsState {
   const base = emptyState();
   const local = readLocal();
